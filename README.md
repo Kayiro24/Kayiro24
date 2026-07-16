@@ -81,5 +81,5 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Kayiro24&background=00000000&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=Kayiro24&background=00000000&hide_border=true&ring=FB8C00&fire=FB8C00&currStreakNum=FB8C00&sideNums=FB8C00&currStreakLabel=FB8C00&dates=888888&sideLabels=888888" alt="GitHub streak" />
 </p>
