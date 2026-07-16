@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Aman Tiwari 👋</h1>
 
 <p align="center">
-  Fullstack Developer • Crafting reliable, event-driven systems at scale
+  Software Engineer • Building reliable production grade systems that scale
 </p>
 
 <p align="center">
